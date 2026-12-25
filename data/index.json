@@ -79,6 +79,38 @@
       "path": "data/26.4_attributes.json",
       "tags": ["attributes"],
       "updated": "2026-12-24"
+    },
+    {
+      "id": "26.1-recipes",
+      "name": "26.1 Recipes",
+      "description": "Every recipe in Minecraft 26.1, and the items in each item tag",
+      "path": "data/26.1_recipes.json",
+      "tags": ["recipes"],
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "26.2-recipes",
+      "name": "26.2 Recipes",
+      "description": "Every recipe in Minecraft 26.2, and the items in each item tag",
+      "path": "data/26.2_recipes.json",
+      "tags": ["recipes"],
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "26.3-recipes",
+      "name": "26.3 Recipes",
+      "description": "Every recipe in Minecraft 26.3, and the items in each item tag",
+      "path": "data/26.3_recipes.json",
+      "tags": ["recipes"],
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "26.4-recipes",
+      "name": "26.4 Recipes",
+      "description": "Every recipe in Minecraft 26.4, and the items in each item tag",
+      "path": "data/26.4_recipes.json",
+      "tags": ["recipes"],
+      "updated": "2026-12-24"
     }
   ]
 }

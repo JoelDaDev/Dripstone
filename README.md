@@ -15,6 +15,7 @@ All data is served as static JSON files. Fetch them directly by path:
 | 26.3 Data | `data/26.3_data.json` | Blocks, items, and more for Minecraft 26.3 |
 | 26.4 Data | `data/26.4_data.json` | Blocks, items, and more for Minecraft 26.4 |
 | Attributes | `data/{version}_attributes.json` | Only the attributes of a version |
+| Recipes | `data/{version}_recipes.json` | Every recipe as the game stores it, and the items in each item tag |
 
 ### Usage
 
