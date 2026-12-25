@@ -10,7 +10,7 @@
       "path": "data/26.1_data.json",
       "category": "Reference",
       "tags": ["blocks", "items", "biomes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "26.2-data",
@@ -19,7 +19,7 @@
       "path": "data/26.2_data.json",
       "category": "Reference",
       "tags": ["blocks", "items", "biomes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "26.2-attributes",
@@ -27,7 +27,7 @@
       "description": "A list of every Attribute in Minecraft 26.2",
       "path": "data/26.2_attributes.json",
       "tags": ["attributes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "26.1-attributes",
@@ -35,7 +35,7 @@
       "description": "A list of every Attribute in Minecraft 26.1",
       "path": "data/26.1_attributes.json",
       "tags": ["attributes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "version-list",
@@ -44,7 +44,7 @@
       "path": "data/version_list.json",
       "category": "Config",
       "tags": ["config", "datapack"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "26.3-data",
@@ -53,7 +53,7 @@
       "path": "data/26.3_data.json",
       "category": "Reference",
       "tags": ["blocks", "items", "biomes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "26.3-attributes",
@@ -61,7 +61,7 @@
       "description": "A list of every Attribute in Minecraft 26.3",
       "path": "data/26.3_attributes.json",
       "tags": ["attributes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "26.4-data",
@@ -70,7 +70,7 @@
       "path": "data/26.4_data.json",
       "category": "Reference",
       "tags": ["blocks", "items", "biomes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "26.4-attributes",
@@ -78,7 +78,7 @@
       "description": "A list of every Attribute in Minecraft 26.4",
       "path": "data/26.4_attributes.json",
       "tags": ["attributes"],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     }
   ]
 }

@@ -36,9 +36,17 @@ REGISTRIES = {
     "attributes": "attribute",
 }
 # our key -> folder in the jar's built-in datapack
-FOLDERS = {"biomes": "worldgen/biome", "enchantments": "enchantment", "damage_types": "damage_type"}
+FOLDERS = {
+    "biomes": "worldgen/biome",
+    "enchantments": "enchantment",
+    "damage_types": "damage_type",
+    # Tags are listed without their #.
+    "block_tags": "tags/block",
+    "item_tags": "tags/item",
+    "biome_tags": "tags/worldgen/biome",
+}
 ORDER = ["blocks", "items", "biomes", "enchantments", "effects", "damage_types", "sound_events",
-         "entities", "game_events", "attributes"]
+         "entities", "game_events", "attributes", "block_tags", "item_tags", "biome_tags"]
 
 
 def classpath(version: str) -> str:
